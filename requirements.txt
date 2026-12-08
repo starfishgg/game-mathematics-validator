@@ -1,0 +1,6 @@
+marimo
+numpy
+polars
+scipy
+matplotlib
+pytest

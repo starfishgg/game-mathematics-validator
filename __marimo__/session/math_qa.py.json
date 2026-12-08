@@ -1,0 +1,95 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "2190fb14fdaba94a5152ded8d9dd4669",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iuZi",
+      "code_hash": "7f5b7c24ee5724c80e783b5698db2365",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Game configuration\n------------------\nStake: \u20ac1.00\nWin probability: 20%\nWin payout: \u20ac5.00\nNumber of spins: 100,000\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "mlJg",
+      "code_hash": "ffbbea96f8ccebfaab95a0fd972d7e93",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "First 20 random numbers:\n[0.77395605 0.43887844 0.85859792 0.69736803 0.09417735 0.97562235\n 0.7611397  0.78606431 0.12811363 0.45038594 0.37079802 0.92676499\n 0.64386512 0.82276161 0.4434142  0.22723872 0.55458479 0.06381726\n 0.82763117 0.6316644 ]\n\nFirst 20 outcomes:\n[False False False False  True False False False  True False False False\n False False False False False  True False False]\n\nFirst 20 payouts:\n[0. 0. 0. 0. 5. 0. 0. 0. 5. 0. 0. 0. 0. 0. 0. 0. 0. 5. 0. 0.]\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "enNn",
+      "code_hash": "ae5d3357d49376e6e92e0a08c29167f6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='enNn-0' random-id='8bac8602-927c-0885-b6f5-c966b611b581'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;spin&#92;&quot;:1,&#92;&quot;win&#92;&quot;:false,&#92;&quot;stake&#92;&quot;:1.0,&#92;&quot;payout&#92;&quot;:0.0},{&#92;&quot;spin&#92;&quot;:2,&#92;&quot;win&#92;&quot;:false,&#92;&quot;stake&#92;&quot;:1.0,&#92;&quot;payout&#92;&quot;:0.0},{&#92;&quot;spin&#92;&quot;:3,&#92;&quot;win&#92;&quot;:false,&#92;&quot;stake&#92;&quot;:1.0,&#92;&quot;payout&#92;&quot;:0.0},{&#92;&quot;spin&#92;&quot;:4,&#92;&quot;win&#92;&quot;:false,&#92;&quot;stake&#92;&quot;:1.0,&#92;&quot;payout&#92;&quot;:0.0},{&#92;&quot;spin&#92;&quot;:5,&#92;&quot;win&#92;&quot;:true,&#92;&quot;stake&#92;&quot;:1.0,&#92;&quot;payout&#92;&quot;:5.0}&#93;&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;spin&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;win&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;,&#91;&quot;stake&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;,&#91;&quot;payout&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aHVo",
+      "code_hash": "efb029d49be2ced40310b7349cf1ac60",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Expected wins: 20.0\nVariance: 16.0\nStandard deviation: 4.0\nProbability of exactly 20 wins: 9.93%\nProbability of 15 to 25 wins: 78.40%\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}

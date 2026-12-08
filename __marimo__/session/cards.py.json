@@ -1,0 +1,112 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "065995709bfd155a3f37e7bc1d178dfa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Ace of Spades, 7 of Hearts, 9 of Clubs\nValue:  17\nBlackjack:  False\nBust:  False\n\nAce of Spades, King of Clubs\nValue:  21\nBlackjack:  True\nBust:  False\n\nAce of Spades, Ace of Clubs, 9 of Clubs\nValue:  21\nBlackjack:  False\nBust:  False\n\nAce of Spades, Ace of Clubs, 9 of Clubs, 5 of Hearts\nValue:  16\nBlackjack:  False\nBust:  False\n\nKing of Spades, Queen of Clubs, 5 of Hearts\nValue:  25\nBlackjack:  False\nBust:  True\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "pdLT",
+      "code_hash": "c5a315d617119fd83f672492c7fbdb4b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Hands simulated: 100,000\nNatural blackjacks: 4,828\nSimulated probability: 4.8280%\nTheoretical probability: 4.8265%\nDifference: 0.0015%\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "hQQK",
+      "code_hash": "73a07a5eaa1e7fe606125586832d6f58",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "P-value: 0.9823\n95% confidence interval: 4.6960% to 4.9627%\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "IYRo",
+      "code_hash": "e07bd6355286ff911ee9e8b05141cd81",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='IYRo-0' random-id='69f47a84-2c1a-314e-ccab-4c52ed4aed66'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;hand_id&#92;&quot;:1,&#92;&quot;player_total&#92;&quot;:20,&#92;&quot;dealer_total&#92;&quot;:18,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:1,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:2,&#92;&quot;player_total&#92;&quot;:21,&#92;&quot;dealer_total&#92;&quot;:17,&#92;&quot;blackjack&#92;&quot;:true,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:2,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:3,&#92;&quot;player_total&#92;&quot;:25,&#92;&quot;dealer_total&#92;&quot;:19,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:true,&#92;&quot;wager_eur&#92;&quot;:5,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:4,&#92;&quot;player_total&#92;&quot;:18,&#92;&quot;dealer_total&#92;&quot;:20,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:1,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:5,&#92;&quot;player_total&#92;&quot;:22,&#92;&quot;dealer_total&#92;&quot;:16,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:true,&#92;&quot;wager_eur&#92;&quot;:10,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:6,&#92;&quot;player_total&#92;&quot;:19,&#92;&quot;dealer_total&#92;&quot;:20,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:2,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:7,&#92;&quot;player_total&#92;&quot;:21,&#92;&quot;dealer_total&#92;&quot;:19,&#92;&quot;blackjack&#92;&quot;:true,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:5,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:8,&#92;&quot;player_total&#92;&quot;:17,&#92;&quot;dealer_total&#92;&quot;:18,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:1,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:9,&#92;&quot;player_total&#92;&quot;:26,&#92;&quot;dealer_total&#92;&quot;:22,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:true,&#92;&quot;wager_eur&#92;&quot;:20,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;},{&#92;&quot;hand_id&#92;&quot;:10,&#92;&quot;player_total&#92;&quot;:20,&#92;&quot;dealer_total&#92;&quot;:21,&#92;&quot;blackjack&#92;&quot;:false,&#92;&quot;bust&#92;&quot;:false,&#92;&quot;wager_eur&#92;&quot;:5,&#92;&quot;game_version&#92;&quot;:&#92;&quot;A&#92;&quot;}&#93;&quot;' data-total-rows='30' data-total-columns='7' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;hand_id&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;player_total&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;dealer_total&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;blackjack&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;,&#91;&quot;bust&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;,&#91;&quot;wager_eur&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;game_version&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
